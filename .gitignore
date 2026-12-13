@@ -1,0 +1,17 @@
+# Credenciales locales
+.env
+**/application-dev.yaml
+
+# Compilados
+target/
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Node (para el frontend)
+node_modules/
+dist/
+.env.local
